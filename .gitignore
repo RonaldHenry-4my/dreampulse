@@ -1,0 +1,23 @@
+# Root-level ignore for publishing action/* as repo root
+# Node and build
+node_modules/
+**/node_modules/
+.DS_Store
+
+# Contracts build outputs
+contracts/artifacts/
+contracts/cache/
+contracts/build-info/
+contracts/typechain-types/
+
+# Local deployments (avoid leaking addresses)
+contracts/deployments/
+
+# Frontend outputs
+frontend/.next/
+frontend/node_modules/
+
+# Env files
+.env
+*.env
+.env.local
